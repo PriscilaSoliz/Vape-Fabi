@@ -1,0 +1,49 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatBot - DejaVapeApp</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body { background: linear-gradient(to bottom right, #f3e8ff, #e0f2fe); }</style>
+</head>
+<body class="flex flex-col h-screen">
+  <header class="bg-purple-600 text-white py-3 px-4 shadow">
+    <h2 class="text-lg font-semibold">Asistente Vape 💬</h2>
+    <p class="text-sm text-purple-200">Estoy aquí para ayudarte</p>
+  </header>
+
+  <main class="flex-1 overflow-y-auto px-4 py-4 space-y-3">
+    <div class="flex items-start">
+      <div class="bg-white rounded-xl px-4 py-2 shadow max-w-[75%] text-sm">
+        Hola ¿Tuviste hoy ganas de vapear?
+      </div>
+    </div>
+
+    <div class="flex justify-end">
+      <div class="bg-purple-500 text-white rounded-xl px-4 py-2 shadow max-w-[75%] text-sm">
+        Sí, pero logré resistir
+      </div>
+    </div>
+
+    <div class="flex items-start">
+      <div class="bg-white rounded-xl px-4 py-2 shadow max-w-[75%] text-sm">
+        ¡Excelente! Salir a caminar o tomar agua pueden ayudarte. ¿Quieres otra sugerencia?
+      </div>
+    </div>
+  </main>
+
+  <form class="bg-white px-4 py-3 flex gap-2 items-center shadow-inner mb-19 pb-10">
+    <input type="text" placeholder="Escribe tu mensaje..."
+      class="flex-1 border border-gray-300 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500" />
+    <button type="submit" class="bg-purple-600 text-white px-4 py-2 rounded-xl text-sm hover:bg-purple-700 transition">
+      Enviar
+    </button>
+  </form>
+
+  <div class="fixed bottom-0 left-0 right-0 bg-white shadow-md py-3 px-4 flex justify-around text-sm text-gray-600 z-10">
+    <a href="home.html">Inicio</a>
+    <a href="dashboard.html">Estadísticas</a>
+    <a href="chatbot.html" class="text-purple-600 font-semibold">ChatBot</a>
+  </div>
+</body>
+</html>

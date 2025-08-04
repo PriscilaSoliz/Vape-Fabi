@@ -1,0 +1,51 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estadísticas - DejaVapeApp</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body { background: linear-gradient(to bottom right, #e0f2fe, #ede9fe); }</style>
+</head>
+<body class="min-h-screen px-4 pt-6 pb-20 flex flex-col items-center">
+  <div class="w-full max-w-sm">
+    <h2 class="text-xl font-bold text-purple-700 mb-4">Tus estadísticas 💡</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+      <div class="bg-white rounded-2xl p-4 shadow text-center">
+        <p class="text-sm text-gray-500">Días sin vapear</p>
+        <p class="text-3xl font-bold text-green-600">4</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 shadow text-center">
+        <p class="text-sm text-gray-500">Mililitros ahorrados</p>
+        <p class="text-3xl font-bold text-blue-600">2.4 ml</p>
+      </div>
+      <div class="bg-white rounded-2xl p-4 shadow text-center col-span-1 sm:col-span-2">
+        <p class="text-sm text-gray-500">Caladas evitadas</p>
+        <p class="text-3xl font-bold text-purple-600">150</p>
+      </div>
+    </div>
+
+    <h3 class="text-md font-semibold text-gray-700 mb-3">Logros desbloqueados 🏅</h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="bg-white p-4 rounded-xl shadow flex flex-col items-center">
+        <span class="text-3xl">🔥</span>
+        <p class="text-sm text-center mt-2 font-semibold">1er día sin vapear</p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow flex flex-col items-center">
+        <span class="text-3xl">🧠</span>
+        <p class="text-sm text-center mt-2 font-semibold">Manejaste un antojo</p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow flex flex-col items-center">
+        <span class="text-3xl">📉</span>
+        <p class="text-sm text-center mt-2 font-semibold">Redujiste tu meta</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fixed bottom-0 left-0 right-0 bg-white shadow-md py-3 px-4 flex justify-around text-sm text-gray-600 z-10">
+    <a href="home.html">Inicio</a>
+    <a href="dashboard.html" class="text-purple-600 font-semibold">Estadísticas</a>
+    <a href="chatbot.html">ChatBot</a>
+  </div>
+</body>
+</html>
